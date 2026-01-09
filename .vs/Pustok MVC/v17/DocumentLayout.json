@@ -1,0 +1,913 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\migrations\\20260109133627_create.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:migrations\\20260109133627_create.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\models\\base\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:models\\base\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\areas\\admin\\viewmodels\\productvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:areas\\admin\\viewmodels\\productvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\areas\\admin\\views\\category\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:areas\\admin\\views\\category\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\areas\\admin\\views\\product\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:areas\\admin\\views\\product\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\areas\\admin\\views\\category\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:areas\\admin\\views\\category\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\areas\\admin\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:areas\\admin\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\areas\\admin\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:areas\\admin\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\areas\\admin\\viewmodels\\categoryvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:areas\\admin\\viewmodels\\categoryvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\wwwroot\\assets\\image\\products\\product-1.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:wwwroot\\assets\\image\\products\\product-1.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\wwwroot\\assets\\image\\products\\product-details-4.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:wwwroot\\assets\\image\\products\\product-details-4.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\wwwroot\\assets\\image\\products\\product-details-5.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:wwwroot\\assets\\image\\products\\product-details-5.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\wwwroot\\assets\\image\\products\\product-16.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:wwwroot\\assets\\image\\products\\product-16.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\wwwroot\\assets\\image\\products\\product-11.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:wwwroot\\assets\\image\\products\\product-11.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\wwwroot\\assets\\image\\products\\product-1.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:wwwroot\\assets\\image\\products\\product-1.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\pustok mvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:pustok mvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\wwwroot\\assets\\image\\products\\product-3.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:wwwroot\\assets\\image\\products\\product-3.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\wwwroot\\assets\\image\\products\\product-15.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:wwwroot\\assets\\image\\products\\product-15.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\wwwroot\\assets\\image\\products\\product-12.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:wwwroot\\assets\\image\\products\\product-12.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\views\\blog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:views\\blog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\views\\auth\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:views\\auth\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\desktop.ini||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:desktop.ini||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\METIN\\AppData\\Local\\SourceServer\\52ce400a335c46c3329ee6c8c00a9380e346bd3c74fdd3c3e376485fcd948142\\Pustok MVC\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\METIN\\OneDrive\\Desktop\\product-details.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\METIN\\OneDrive\\Desktop\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\METIN\\OneDrive\\Desktop\\cart.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\METIN\\OneDrive\\Desktop\\pustok-104\\changelog.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\migrations\\20260109132905_new update.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:migrations\\20260109132905_new update.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|c:\\users\\metin\\onedrive\\desktop\\pustok task\\pustok mvc\\migrations\\20260109111603_createdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2FC9B67-E0FA-439D-A675-AAB7271054BE}|Pustok MVC.csproj|solutionrelative:migrations\\20260109111603_createdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260109133627_Create.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Migrations\\20260109133627_Create.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260109133627_Create.cs",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Migrations\\20260109133627_Create.cs",
+              "RelativeToolTip": "Migrations\\20260109133627_Create.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T13:36:27.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "20260109132905_NEW UPDATE.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Migrations\\20260109132905_NEW UPDATE.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260109132905_NEW UPDATE.cs",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Migrations\\20260109132905_NEW UPDATE.cs",
+              "RelativeToolTip": "Migrations\\20260109132905_NEW UPDATE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T13:29:05.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\Category\\Update.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Category\\Update.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\Category\\Update.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Category\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T12:20:07.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\Product\\Detail.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Product\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\Product\\Detail.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Product\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T12:29:34.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T12:29:04.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAD8BAAAAAAAAAAAkwFoBAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T11:32:54.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Models\\Base\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Base\\Category.cs",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Models\\Base\\Category.cs",
+              "RelativeToolTip": "Models\\Base\\Category.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T12:36:33.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-08T11:08:47.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T12:29:56.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T12:19:23.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductVM.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\ViewModels\\ProductVM.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModels\\ProductVM.cs",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\ViewModels\\ProductVM.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModels\\ProductVM.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAAB4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T12:13:23.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\DAL\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DAL\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\DAL\\AppDbContext.cs",
+              "RelativeToolTip": "DAL\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T12:17:09.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\Category\\Detail.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Category\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\Category\\Detail.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Category\\Detail.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T12:19:44.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T12:18:11.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T11:30:49.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAACwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T12:08:00.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T12:08:26.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:56:51.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T12:30:18.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CategoryVM.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\ViewModels\\CategoryVM.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModels\\CategoryVM.cs",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\ViewModels\\CategoryVM.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModels\\CategoryVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T12:13:12.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "product-1.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\wwwroot\\assets\\image\\products\\product-1.jpg",
+              "RelativeDocumentMoniker": "wwwroot\\assets\\image\\products\\product-1.jpg",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\wwwroot\\assets\\image\\products\\product-1.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "RelativeToolTip": "wwwroot\\assets\\image\\products\\product-1.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-01-09T11:40:45.02Z",
+              "EditorCaption": " - Bitmap [700x700, 24 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T13:34:02.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "product-details-5.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\wwwroot\\assets\\image\\products\\product-details-5.jpg",
+              "RelativeDocumentMoniker": "wwwroot\\assets\\image\\products\\product-details-5.jpg",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\wwwroot\\assets\\image\\products\\product-details-5.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "RelativeToolTip": "wwwroot\\assets\\image\\products\\product-details-5.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-01-09T11:38:46.841Z",
+              "EditorCaption": " - Bitmap [700x700, 24 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T13:36:56.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HomeVM.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\ViewModels\\HomeVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\HomeVM.cs",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\ViewModels\\HomeVM.cs",
+              "RelativeToolTip": "ViewModels\\HomeVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T11:17:28.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "product-16.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\wwwroot\\assets\\image\\products\\product-16.jpg",
+              "RelativeDocumentMoniker": "wwwroot\\assets\\image\\products\\product-16.jpg",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\wwwroot\\assets\\image\\products\\product-16.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "RelativeToolTip": "wwwroot\\assets\\image\\products\\product-16.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-01-09T11:38:43.811Z",
+              "EditorCaption": " - Bitmap [700x700, 24 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "product-1.png - PNG [700x700, 24 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\wwwroot\\assets\\image\\products\\product-1.png",
+              "RelativeDocumentMoniker": "wwwroot\\assets\\image\\products\\product-1.png",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\wwwroot\\assets\\image\\products\\product-1.png - PNG [700x700, 24 bit, PNG]",
+              "RelativeToolTip": "wwwroot\\assets\\image\\products\\product-1.png - PNG [700x700, 24 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-01-09T11:38:41.964Z",
+              "EditorCaption": " - PNG [700x700, 24 bit, PNG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "product-details-4.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\wwwroot\\assets\\image\\products\\product-details-4.jpg",
+              "RelativeDocumentMoniker": "wwwroot\\assets\\image\\products\\product-details-4.jpg",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\wwwroot\\assets\\image\\products\\product-details-4.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "RelativeToolTip": "wwwroot\\assets\\image\\products\\product-details-4.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-01-09T11:25:52.435Z",
+              "EditorCaption": " - Bitmap [700x700, 24 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T11:36:44.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T11:34:52.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "product-11.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\wwwroot\\assets\\image\\products\\product-11.jpg",
+              "RelativeDocumentMoniker": "wwwroot\\assets\\image\\products\\product-11.jpg",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\wwwroot\\assets\\image\\products\\product-11.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "RelativeToolTip": "wwwroot\\assets\\image\\products\\product-11.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-01-09T11:25:48.696Z",
+              "EditorCaption": " - Bitmap [700x700, 24 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAABkBAAAAAAAAAAAqwLEBAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T11:35:56.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-09T11:28:39.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "product-3.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\wwwroot\\assets\\image\\products\\product-3.jpg",
+              "RelativeDocumentMoniker": "wwwroot\\assets\\image\\products\\product-3.jpg",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\wwwroot\\assets\\image\\products\\product-3.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "RelativeToolTip": "wwwroot\\assets\\image\\products\\product-3.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-01-09T11:25:51.515Z",
+              "EditorCaption": " - Bitmap [700x700, 24 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "product-15.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\wwwroot\\assets\\image\\products\\product-15.jpg",
+              "RelativeDocumentMoniker": "wwwroot\\assets\\image\\products\\product-15.jpg",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\wwwroot\\assets\\image\\products\\product-15.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "RelativeToolTip": "wwwroot\\assets\\image\\products\\product-15.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-01-09T11:25:50.751Z",
+              "EditorCaption": " - Bitmap [700x700, 24 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Pustok MVC.csproj",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Pustok MVC.csproj",
+              "RelativeDocumentMoniker": "Pustok MVC.csproj",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Pustok MVC.csproj",
+              "RelativeToolTip": "Pustok MVC.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-08T11:05:07.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "product-12.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\wwwroot\\assets\\image\\products\\product-12.jpg",
+              "RelativeDocumentMoniker": "wwwroot\\assets\\image\\products\\product-12.jpg",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\wwwroot\\assets\\image\\products\\product-12.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "RelativeToolTip": "wwwroot\\assets\\image\\products\\product-12.jpg - Bitmap [700x700, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-01-09T11:25:49.834Z",
+              "EditorCaption": " - Bitmap [700x700, 24 bit, JPG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "20260109111603_CreateDb.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Migrations\\20260109111603_CreateDb.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260109111603_CreateDb.cs",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Migrations\\20260109111603_CreateDb.cs",
+              "RelativeToolTip": "Migrations\\20260109111603_CreateDb.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAABAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T11:16:04.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAALMAAAAAAAAAAAAAAOAAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T10:51:45.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAEkDAAAAAAAAAAAAAFkDAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T11:14:53.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEsEAAAAAAAAAAAwwHEEAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T11:49:46.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Models\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Models\\Base\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Models\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "Models\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T12:18:48.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Views\\Auth\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\Index.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Views\\Auth\\Index.cshtml",
+              "RelativeToolTip": "Views\\Auth\\Index.cshtml",
+              "ViewState": "AgIAAA0BAAAAAAAAAAAAADIBAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T11:13:46.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T13:36:21.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Views\\Blog\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Blog\\Index.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Views\\Blog\\Index.cshtml",
+              "RelativeToolTip": "Views\\Blog\\Index.cshtml",
+              "ViewState": "AgIAAIYBAAAAAAAAAAAwwKwBAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T11:14:09.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Views\\Shop\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shop\\Index.cshtml",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Views\\Shop\\Index.cshtml",
+              "RelativeToolTip": "Views\\Shop\\Index.cshtml",
+              "ViewState": "AgIAACoCAAAAAAAAAAAwwFACAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T11:14:23.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ShopController.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Controllers\\ShopController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ShopController.cs",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Controllers\\ShopController.cs",
+              "RelativeToolTip": "Controllers\\ShopController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T13:35:14.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "desktop.ini",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\desktop.ini",
+              "RelativeDocumentMoniker": "desktop.ini",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\desktop.ini",
+              "RelativeToolTip": "desktop.ini",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002768|",
+              "WhenOpened": "2026-01-08T11:08:47.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "BlogController.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Controllers\\BlogController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BlogController.cs",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Controllers\\BlogController.cs",
+              "RelativeToolTip": "Controllers\\BlogController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T13:33:36.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T13:33:08.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\AppData\\Local\\SourceServer\\52ce400a335c46c3329ee6c8c00a9380e346bd3c74fdd3c3e376485fcd948142\\Pustok MVC\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\SourceServer\\52ce400a335c46c3329ee6c8c00a9380e346bd3c74fdd3c3e376485fcd948142\\Pustok MVC\\Program.cs",
+              "ToolTip": "C:\\Users\\METIN\\AppData\\Local\\SourceServer\\52ce400a335c46c3329ee6c8c00a9380e346bd3c74fdd3c3e376485fcd948142\\Pustok MVC\\Program.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\SourceServer\\52ce400a335c46c3329ee6c8c00a9380e346bd3c74fdd3c3e376485fcd948142\\Pustok MVC\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwBAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T12:42:19.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\Pustok Task\\Pustok MVC\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T13:34:28.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "cart.html",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\cart.html",
+              "RelativeDocumentMoniker": "..\\..\\cart.html",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\cart.html",
+              "RelativeToolTip": "..\\..\\cart.html",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-17T11:15:16.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\index.html",
+              "RelativeDocumentMoniker": "..\\..\\index.html",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\index.html",
+              "RelativeToolTip": "..\\..\\index.html",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-17T11:17:12.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "product-details.html",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\product-details.html",
+              "RelativeDocumentMoniker": "..\\..\\product-details.html",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\product-details.html",
+              "RelativeToolTip": "..\\..\\product-details.html",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-17T11:07:30.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "changelog.txt",
+              "DocumentMoniker": "C:\\Users\\METIN\\OneDrive\\Desktop\\pustok-104\\changelog.txt",
+              "RelativeDocumentMoniker": "..\\..\\pustok-104\\changelog.txt",
+              "ToolTip": "C:\\Users\\METIN\\OneDrive\\Desktop\\pustok-104\\changelog.txt",
+              "RelativeToolTip": "..\\..\\pustok-104\\changelog.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-17T10:48:33.092Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
